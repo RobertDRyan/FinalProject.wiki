@@ -1,0 +1,4 @@
+On the home page you are greeted by a nav bar, With an "Add a car!" button. 
+This button will take you to a page where you can input  the Make, Model, Engine size and Year of your preferred vehicle. The next button is "View all cars!" button, this will take you to a page that displays all cars that have been inputted into the database. 
+On the view all page you will also find a search functionality, where you select the make you want to search and if the cars of that make are in the database they will be displayed back to you. 
+With each of the entries displayed they can be edited and deleted individually.
